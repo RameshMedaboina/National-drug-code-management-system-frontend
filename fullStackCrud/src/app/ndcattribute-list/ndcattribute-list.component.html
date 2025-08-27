@@ -1,0 +1,30 @@
+
+
+<div class="container">
+    <a routerLink = "/create-ndcattribute" class="btn btn-warning my-4">Add Drug Details</a>
+    <table class="table">
+        <thead class="bg-dark text-white text-center borderadd">
+        <tr>
+            
+            <th scope="col">NDC</th>
+            <th scope="col">Generic Name</th>
+            <th scope="col">Brand Name</th>
+             <th scope="col">Package</th>
+            <th scope="col">Action</th>
+        </tr>
+        </thead>
+        <tbody class=" table-warning text-center">
+            <tr *ngFor="let ndcAttribute of ndcattributes" class="borderadd">
+               
+               <td>{{ ndcAttribute.ndc }}</td>
+               <td>{{ ndcAttribute.genericName }}</td>
+               <td>{{ ndcAttribute.brandName }}</td>              
+               <td>{{ ndcAttribute.pkg }}</td>
+               <td>
+                    <button class="btn btn-success" (click)="updateNdcAttribute(ndcAttribute.id)">Update</button>
+                    <button class="btn btn-danger mx-1" (click)="deleteNdcAttribute(ndcAttribute.id)">Delete</button>
+               </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

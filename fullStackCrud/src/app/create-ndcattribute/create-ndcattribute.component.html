@@ -1,0 +1,32 @@
+<div class="container">
+    <div class="form-box ">
+        <h3 class="my-3">Create New Drug Data</h3>
+
+        <form (ngSubmit)="onSubmit()" class="border rounded p-3">
+            <div class="form-group mb-2">
+                <label for="exampleInput1">NDC</label>
+                <input type="text" class="form-control" id="exampleInput1"
+                        name="ndc" placeholder="ndc"  [(ngModel)]="ndcattribute.ndc">
+
+            </div>
+            <div class="form-group mb-2">
+                <label for="exampleInput2">Generic Name</label>
+                <input type="text" class="form-control" id="exampleInput2" 
+                name="genericName" placeholder="Generic Name"  [(ngModel)]="ndcattribute.genericName">
+            </div>
+             <div class="form-group mb-2">
+                <label for="exampleInput2">Brand Name</label>
+                <input type="text" class="form-control" id="exampleInput2" 
+                name="brandName" placeholder="brand Name"  [(ngModel)]="ndcattribute.brandName">
+            </div>
+              <div class="form-group mb-2">
+                <label for="exampleInput2">Package</label>
+                <input type="text" class="form-control" id="exampleInput2" 
+                name="pkg" placeholder="Package"  [(ngModel)]="ndcattribute.pkg">
+            </div>
+            <button type="submit" class="btn btn-primary my-3">Submit</button>
+        </form>
+    </div>
+
+
+</div>
